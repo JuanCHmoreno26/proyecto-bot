@@ -1,0 +1,74 @@
+
+# ==========================================
+# SOLANA PAPER BOT - SECURITY
+# ==========================================
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+.secrets/
+secrets/
+
+# API credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.seed
+*.mnemonic
+
+# Solana wallets and keypairs
+**/id.json
+**/keypair.json
+**/wallet.json
+**/solana-keypair.json
+**/*secret*.json
+**/*credentials*.json
+
+# Local databases and SQLite auxiliary files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Logs
+*.log
+logs/
+
+# Process files
+*.pid
+*.sock
+
+# Temporary files and backups
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*.orig
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
